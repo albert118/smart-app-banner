@@ -22,10 +22,10 @@
     "private": true,
     "dependencies": {
         "@easy-smart-app-banner/vue-plugin": "^3.0.0",
-        "@vueuse/core": "^15.0.0",
+        "@vueuse/core": "^15.1.0",
         "js-logger": "^1.6.1",
-        "vue": "^3.5.45",
-        "vue-router": "^5.5.0"
+        "vue": "^3.5.46",
+        "vue-router": "^5.5.2"
     },
     "devDependencies": {
         "@types/node": "^24.19.2",
